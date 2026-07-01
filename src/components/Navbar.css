@@ -1,0 +1,48 @@
+.navbar{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  height:66px;display:flex;align-items:center;justify-content:space-between;
+  padding:0 5%;
+  transition:background .3s,border-color .3s;
+  border-bottom:1px solid transparent;
+}
+.navbar.scrolled{
+  background:rgba(10,10,15,0.92);
+  backdrop-filter:blur(20px);
+  border-color:var(--border);
+}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-badge{
+  width:42px;height:42px;border-radius:50%;
+  background:linear-gradient(135deg,var(--red3),var(--red));
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  border:1px solid var(--red2);line-height:1;
+}
+.logo-badge span{font-family:'Rajdhani',sans-serif;font-weight:700;font-size:.85rem;color:#fff;letter-spacing:.5px}
+.logo-sub{font-size:.5rem!important;letter-spacing:2px!important;opacity:.85}
+.nav-name{font-family:'Rajdhani',sans-serif;font-weight:700;font-size:1.1rem;color:var(--text);letter-spacing:1px}
+.nav-name span{color:var(--red)}
+.nav-links{display:flex;gap:1.8rem;list-style:none}
+.nav-links button{
+  background:none;border:none;cursor:pointer;
+  font-family:'Fira Code',monospace;font-size:.78rem;font-weight:500;
+  color:var(--text3);letter-spacing:.08em;text-transform:lowercase;
+  transition:color .2s;padding:4px 0;
+}
+.nav-links button:hover,.nav-links button.active{color:var(--red)}
+.nav-right{display:flex;align-items:center;gap:12px}
+.nav-hire{
+  background:transparent;border:1px solid var(--red);
+  color:var(--red);font-family:'Fira Code',monospace;font-size:.78rem;font-weight:500;
+  padding:7px 16px;border-radius:4px;text-decoration:none;
+  transition:background .2s,color .2s;letter-spacing:.05em;white-space:nowrap;
+}
+.nav-hire:hover{background:var(--red);color:#fff}
+.menu-btn{display:none;background:none;border:none;color:var(--text);cursor:pointer}
+@media(max-width:900px){
+  .nav-links{display:none;position:fixed;top:66px;left:0;right:0;background:rgba(10,10,15,.98);flex-direction:column;gap:0;padding:1rem 0;border-bottom:1px solid var(--border)}
+  .nav-links.open{display:flex}
+  .nav-links li{width:100%}
+  .nav-links button{width:100%;padding:14px 5%;text-align:left;font-size:.9rem}
+  .menu-btn{display:flex}
+}
+@media(max-width:480px){.navbar{padding:0 1.2rem}}

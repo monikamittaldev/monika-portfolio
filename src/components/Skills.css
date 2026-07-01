@@ -1,0 +1,18 @@
+.skills-section{padding:6rem 5%;background:var(--dark);position:relative;z-index:1}
+.skills-inner{max-width:1200px;margin:0 auto}
+.skills-cats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;margin-bottom:2.5rem}
+.skill-cat{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:1.3rem;transition:border-color .2s}
+.skill-cat:hover{border-color:var(--border2)}
+.sc-title{font-family:'Fira Code',monospace;font-size:.68rem;font-weight:500;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:1.1rem;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.skill-bar{margin-bottom:.9rem}
+.skill-bar:last-child{margin-bottom:0}
+.sb-row{display:flex;justify-content:space-between;margin-bottom:5px}
+.sb-name{font-size:.8rem;color:var(--text);font-weight:500}
+.sb-pct{font-family:'Fira Code',monospace;font-size:.72rem;color:var(--red)}
+.sb-track{height:4px;background:rgba(255,255,255,.06);border-radius:100px;overflow:hidden}
+.sb-fill{height:100%;border-radius:100px;background:linear-gradient(90deg,var(--red3),var(--red2))}
+.tech-chips{display:flex;flex-wrap:wrap;gap:10px}
+.tech-chip{display:flex;align-items:center;gap:7px;background:var(--card2);border:1px solid var(--border);border-radius:6px;padding:6px 12px;font-size:.78rem;color:var(--text2);transition:border-color .2s,color .2s;font-family:'Fira Code',monospace;cursor:default}
+@media(max-width:1024px){.skills-cats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){.skills-section{padding:4rem 1.2rem}.skills-cats{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.skills-cats{grid-template-columns:1fr}}
