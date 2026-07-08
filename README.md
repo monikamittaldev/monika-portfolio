@@ -1,5 +1,10 @@
 # Monika Mittal — Portfolio (React + Vite)
 
+---
+
+Live Demo : https://monika-portfolio-eosin.vercel.app/
+
+---
 ## 🚀 Setup & Run
 
 ```bash
@@ -50,6 +55,3 @@ public/
 - Accent: #e63946 (red/crimson)
 - Font: Rajdhani (headings) + Fira Code (mono) + Inter (body)
 
-## 🌐 Deploy to Netlify
-1. Run `npm run build`
-2. Drag the `dist/` folder to https://app.netlify.com/drop
