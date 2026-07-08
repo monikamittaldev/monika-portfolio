@@ -99,7 +99,7 @@ export default function Certificates() {
         >
           <div>
             <div className="rb-title">📄 Download Full Resume</div>
-            <div className="rb-sub">Monika Mittal · Full Stack Developer · PDF</div>
+            <div className="rb-sub">Monika · Full Stack Developer · PDF</div>
           </div>
           <a href="/resume.pdf" download className="btn-red">⬇ Download CV</a>
         </motion.div>

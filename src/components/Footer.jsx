@@ -39,7 +39,7 @@ export default function Footer() {
       </div>
       <div className="footer-divider"/>
       <div className="footer-bottom">
-        <p>© 2026 Monika Mittal. All rights reserved.</p>
+        <p>© 2026 Monika . All rights reserved.</p>
         <p>Built with <span style={{color:'var(--red)'}}>♥</span> · Bathinda, Punjab</p>
       </div>
     </footer>

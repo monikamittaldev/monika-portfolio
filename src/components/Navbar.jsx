@@ -30,10 +30,9 @@ export default function Navbar() {
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <a href="#home" className="nav-logo" onClick={e => { e.preventDefault(); scrollTo('home'); }}>
         <div className="logo-badge">
-          <span>MM</span>
-          <span className="logo-sub">DEV</span>
+          <span>M</span><span className="logo-sub">DEV</span>          
         </div>
-        <span className="nav-name">Monika <span>Mittal</span></span>
+        <span className="nav-name">Monika </span>
       </a>
 
       <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>

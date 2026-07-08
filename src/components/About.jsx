@@ -32,7 +32,7 @@ export default function About() {
         <div className="about-grid">
           <motion.div variants={fade} initial="hidden" animate={inView ? 'show' : 'hidden'}>
             <div className="about-text">
-              <p>Hi, I'm Monika Mittal, a Full Stack Developer with 3+ years of professional experience building Android and web applications. I specialize in creating responsive, scalable and user-friendly applications using modern technologies.</p>
+              <p>Hi, I'm Monika, a Full Stack Developer with 3+ years of professional experience building Android and web applications. I specialize in creating responsive, scalable and user-friendly applications using modern technologies.</p>
               <p>My journey started with Android development at RedLizard Studioz, evolved through educational tech at Smartedge Education, and in 2026 I made a deliberate pivot to the MERN stack through Internshala's Full Stack Development programme.</p>
               <p>I love turning ideas into real-world digital products — from database schema design to polished React UIs.</p>
             </div>

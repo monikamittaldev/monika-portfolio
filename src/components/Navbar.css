@@ -12,15 +12,42 @@
 }
 .nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo-badge{
+  position:relative;
   width:42px;height:42px;border-radius:50%;
   background:linear-gradient(135deg,var(--red3),var(--red));
-  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  display:flex;flex-direction:row;align-items:center;justify-content:center;
   border:1px solid var(--red2);line-height:1;
+  box-shadow:0 0 0 1px rgba(220,38,38,0.08), 0 6px 16px -6px rgba(220,38,38,0.55);
+  transition:transform .25s ease, box-shadow .25s ease;
+}
+.nav-logo:hover .logo-badge{
+  transform:translateY(-2px);
+  box-shadow:0 0 0 1px rgba(220,38,38,0.2), 0 10px 22px -6px rgba(220,38,38,0.75);
 }
 .logo-badge span{font-family:'Rajdhani',sans-serif;font-weight:700;font-size:.85rem;color:#fff;letter-spacing:.5px}
-.logo-sub{font-size:.5rem!important;letter-spacing:2px!important;opacity:.85}
-.nav-name{font-family:'Rajdhani',sans-serif;font-weight:700;font-size:1.1rem;color:var(--text);letter-spacing:1px}
+.logo-sub{
+  position:absolute;
+  bottom:-1px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#0a0a0f;
+  border:1px solid var(--red2);
+  border-radius:3px;
+  padding:1px 6px;
+  font-family:'Fira Code',monospace;
+  font-size:.5rem!important;letter-spacing:1.5px!important;
+  color:var(--red);
+  opacity:1;
+}
+.nav-name{font-family:'Rajdhani',sans-serif;font-weight:700;font-size:1.1rem;color:var(--text);letter-spacing:1px;display:inline-flex;align-items:center;gap:8px}
 .nav-name span{color:var(--red)}
+.nav-name::after{
+  content:'';
+  width:5px;height:5px;
+  border-radius:50%;
+  background:var(--red);
+  box-shadow:0 0 6px 1px var(--red);
+}
 .nav-links{display:flex;gap:1.8rem;list-style:none}
 .nav-links button{
   background:none;border:none;cursor:pointer;

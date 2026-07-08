@@ -4,7 +4,7 @@ export const projects = [
   {
     id: 1,
     cat: 'Full Stack MERN · Capstone',
-    title: 'YouTube — YouTube Clone',
+    title: 'YouTube Clone',
     desc: 'A full-featured YouTube clone with video browsing by category, channel management, comments, likes/dislikes, JWT authentication, and a responsive React frontend built with Tailwind CSS v4 and custom hooks.',
     tech: ['React 18', 'Vite', 'Tailwind v4', 'Node.js', 'Express', 'MongoDB Atlas', 'JWT', 'Multer'],
     github: `${GITHUB_BASE}/youtube-clone-frontend`,
@@ -159,7 +159,7 @@ export const experience = [
     points: [
       'Completed 5 module certifications: HTML/CSS, Git, JavaScript, React, Node/Express/MongoDB',
       'Capstone: ViewTube — full-featured MERN YouTube clone with auth, categories, comments',
-      'ShoppyGlobe e-commerce app (frontend + backend), SkyMist weather app (Netlify deployed)',
+      'Urban Basket e-commerce app (frontend + backend), SkyMist weather app (Netlify deployed)',
       'Active GitHub profile at monikamittaldev with 30+ commits per project',
     ],
   },

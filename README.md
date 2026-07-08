@@ -1,4 +1,4 @@
-# Monika Mittal — Portfolio (React + Vite)
+# Monika — Portfolio (React + Vite)
 
 ---
 

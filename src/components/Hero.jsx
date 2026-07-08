@@ -61,8 +61,8 @@ export default function Hero() {
             <span className="wave">👋</span> Hello, I'm
           </motion.div>
           <motion.h1 variants={fadeUp}>
-            <span className="white">MONIKA</span><br />
-            <span className="red-glow">MITTAL</span>
+            <span className="white">MON</span>
+            <span className="red-glow">IKA</span>
           </motion.h1>
           <motion.div className="hero-role-wrap" variants={fadeUp}>
             <TypeAnimation
@@ -113,7 +113,7 @@ export default function Hero() {
             </div>
             <pre className="code-body"><code>
 {``}<span className="c-blue">const</span> <span className="c-green">developer</span> <span className="c-w">= {'{'}</span>{`
-  `}<span className="c-y">name</span><span className="c-w">:</span> <span className="c-r">"Monika Mittal"</span><span className="c-w">,</span>{`
+  `}<span className="c-y">name</span><span className="c-w">:</span> <span className="c-r">"Monika"</span><span className="c-w">,</span>{`
   `}<span className="c-y">role</span><span className="c-w">:</span> <span className="c-r">"Full Stack Dev"</span><span className="c-w">,</span>{`
   `}<span className="c-y">location</span><span className="c-w">:</span> <span className="c-r">"Bathinda, IN"</span><span className="c-w">,</span>{`
   `}<span className="c-y">experience</span><span className="c-w">:</span> <span className="c-p">3</span><span className="c-w">,</span>{`
